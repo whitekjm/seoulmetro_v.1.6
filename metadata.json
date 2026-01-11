@@ -1,0 +1,5 @@
+{
+  "name": "4조 2교대 스케쥴 v.1.6",
+  "description": "A web application to visualize and track a 4-team, 2-shift work rotation schedule. Users can view the monthly calendar, navigate between months, and highlight a specific team's schedule.",
+  "requestFramePermissions": []
+}
